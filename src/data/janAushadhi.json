@@ -1,0 +1,410 @@
+[
+  {
+    "id": "paracetamol-650",
+    "genericName": "Paracetamol 650 mg Tablet",
+    "saltKeywords": ["paracetamol", "acetaminophen"],
+    "brandAliases": ["dolo 650", "dolo-650", "dolo", "calpol 650", "p-650", "crocin 650"],
+    "strength": "650 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 34,
+    "janAushadhiPerPack": 11,
+    "category": "Fever & Pain",
+    "purpose": {
+      "en": "Reduces fever and relieves mild to moderate pain.",
+      "hi": "बुखार कम करने और हल्के से मध्यम दर्द से राहत के लिए।",
+      "te": "జ్వరం తగ్గించడానికి మరియు తేలికపాటి నుండి మధ్యస్థ నొప్పి ఉపశమనానికి."
+    }
+  },
+  {
+    "id": "paracetamol-500",
+    "genericName": "Paracetamol 500 mg Tablet",
+    "saltKeywords": ["paracetamol", "acetaminophen"],
+    "brandAliases": ["crocin advance", "crocin 500", "crocin", "calpol 500", "metacin"],
+    "strength": "500 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 24,
+    "janAushadhiPerPack": 7,
+    "category": "Fever & Pain",
+    "purpose": {
+      "en": "Reduces fever and body ache.",
+      "hi": "बुखार और शरीर दर्द कम करने के लिए।",
+      "te": "జ్వరం మరియు ఒళ్ళు నొప్పులు తగ్గించడానికి."
+    }
+  },
+  {
+    "id": "azithromycin-500",
+    "genericName": "Azithromycin 500 mg Tablet",
+    "saltKeywords": ["azithromycin"],
+    "brandAliases": ["azee 500", "azee", "azithral 500", "azithral", "zithromax"],
+    "strength": "500 mg",
+    "packSize": 5,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 132,
+    "janAushadhiPerPack": 45,
+    "category": "Antibiotic",
+    "purpose": {
+      "en": "Antibiotic for bacterial throat, chest, and respiratory infections.",
+      "hi": "गले, छाती और श्वसन के बैक्टीरियल संक्रमण के लिए एंटीबायोटिक।",
+      "te": "గొంతు, ఛాతీ మరియు శ్వాసకోశ బ్యాక్టీరియా ఇన్ఫెక్షన్లకు యాంటీబయాటిక్."
+    }
+  },
+  {
+    "id": "pantoprazole-domperidone",
+    "genericName": "Pantoprazole 40 mg + Domperidone 30 mg SR Capsule",
+    "saltKeywords": ["pantoprazole", "domperidone"],
+    "brandAliases": ["pan-d", "pan d", "pantocid d", "pantocid-d", "pantop d"],
+    "strength": "40 mg / 30 mg",
+    "packSize": 15,
+    "unitLabel": "capsules",
+    "brandedMrpPerPack": 210,
+    "janAushadhiPerPack": 32,
+    "category": "Acidity & Gastric",
+    "purpose": {
+      "en": "Reduces stomach acidity, reflux, and nausea. Best taken before breakfast.",
+      "hi": "पेट की गैस, एसिडिटी और मतली कम करने के लिए। नाश्ते से पहले लें।",
+      "te": "కడుపులో ఆమ్లత్వం, గ్యాస్ మరియు వికారం తగ్గిస్తుంది. అల్పాహారానికి ముందు వేసుకోండి."
+    }
+  },
+  {
+    "id": "pantoprazole-40",
+    "genericName": "Pantoprazole 40 mg Tablet",
+    "saltKeywords": ["pantoprazole"],
+    "brandAliases": ["pan 40", "pan-40", "pantocid 40", "pantop 40"],
+    "strength": "40 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 165,
+    "janAushadhiPerPack": 18,
+    "category": "Acidity & Gastric",
+    "purpose": {
+      "en": "Protects stomach lining and controls acid reflux.",
+      "hi": "पेट की परत की सुरक्षा और एसिडिटी नियंत्रित करने के लिए।",
+      "te": "కడుపు గోడను రక్షిస్తుంది మరియు యాసిడ్ రిఫ్లక్స్‌ను నియంత్రిస్తుంది."
+    }
+  },
+  {
+    "id": "diphenhydramine-syrup",
+    "genericName": "Diphenhydramine + Ammonium Chloride Cough Syrup (100 ml)",
+    "saltKeywords": ["diphenhydramine", "ammonium chloride"],
+    "brandAliases": ["benadryl", "benadryl syrup", "syp benadryl"],
+    "strength": "100 ml bottle",
+    "packSize": 1,
+    "unitLabel": "bottle",
+    "brandedMrpPerPack": 148,
+    "janAushadhiPerPack": 42,
+    "category": "Cough & Cold",
+    "purpose": {
+      "en": "Relieves cough, throat irritation, and allergy symptoms; may cause drowsiness.",
+      "hi": "खांसी, गले की खराश और एलर्जी से राहत; इससे नींद आ सकती है।",
+      "te": "దగ్గు, గొంతు దురద మరియు అలెర్జీ నుండి ఉపశమనం; నిద్ర రావచ్చు."
+    }
+  },
+  {
+    "id": "glimepiride-metformin",
+    "genericName": "Glimepiride 2 mg + Metformin 500 mg SR Tablet",
+    "saltKeywords": ["glimepiride", "metformin"],
+    "brandAliases": ["glycomet-gp 2", "glycomet gp 2", "glycomet gp2", "amaryl m2", "glimisave m2"],
+    "strength": "2 mg / 500 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 212,
+    "janAushadhiPerPack": 29,
+    "category": "Diabetes",
+    "purpose": {
+      "en": "Helps control high blood sugar levels in Type 2 diabetes.",
+      "hi": "टाइप 2 डायबिटीज़ में ब्लड शुगर नियंत्रित रखने के लिए।",
+      "te": "టైప్ 2 డయాబెటిస్‌లో రక్తంలో చక్కెర స్థాయిలను నియంత్రిస్తుంది."
+    }
+  },
+  {
+    "id": "telmisartan-40",
+    "genericName": "Telmisartan 40 mg Tablet",
+    "saltKeywords": ["telmisartan"],
+    "brandAliases": ["telma 40", "telma", "telmikind 40", "telsartan 40", "cresar 40"],
+    "strength": "40 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 195,
+    "janAushadhiPerPack": 22,
+    "category": "Blood Pressure",
+    "purpose": {
+      "en": "Lowers high blood pressure and protects heart and kidneys.",
+      "hi": "हाई ब्लड प्रेशर कम करने और दिल व किडनी की सुरक्षा के लिए।",
+      "te": "అధిక రక్తపోటును తగ్గించి గుండె మరియు మూత్రపిండాలను రక్షిస్తుంది."
+    }
+  },
+  {
+    "id": "aspirin-75",
+    "genericName": "Aspirin 75 mg Gastro-Resistant Tablet",
+    "saltKeywords": ["aspirin", "acetylsalicylic acid"],
+    "brandAliases": ["ecosprin 75", "ecosprin", "disprin 75", "loprin 75"],
+    "strength": "75 mg",
+    "packSize": 14,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 11,
+    "janAushadhiPerPack": 5,
+    "category": "Heart Protection",
+    "purpose": {
+      "en": "Low-dose blood thinner used to help prevent heart attack and stroke clots.",
+      "hi": "दिल के दौरे और थक्के (क्लॉट) से बचाव के लिए कम खुराक की खून पतला करने वाली दवा।",
+      "te": "గుండెపోటు మరియు రక్తం గడ్డకట్టడాన్ని నివారించే తక్కువ మోతాదు రక్తాన్ని పలుచబరిచే మందు."
+    }
+  },
+  {
+    "id": "atorvastatin-10",
+    "genericName": "Atorvastatin 10 mg Tablet",
+    "saltKeywords": ["atorvastatin"],
+    "brandAliases": ["atorva 10", "atorva", "lipitor 10", "storvas 10", "atocor 10"],
+    "strength": "10 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 112,
+    "janAushadhiPerPack": 14,
+    "category": "Cholesterol",
+    "purpose": {
+      "en": "Lowers bad cholesterol (LDL) to protect blood vessels and heart.",
+      "hi": "खराब कोलेस्ट्रॉल कम करके नसों और दिल को सुरक्षित रखती है।",
+      "te": "చెడు కొలెస్ట్రాల్‌ను తగ్గించి రక్తనాళాలు మరియు గుండెను రక్షిస్తుంది."
+    }
+  },
+  {
+    "id": "ibuprofen-400",
+    "genericName": "Ibuprofen 400 mg Tablet",
+    "saltKeywords": ["ibuprofen"],
+    "brandAliases": ["brufen 400", "brufen", "ibuprofen", "ibugesic 400"],
+    "strength": "400 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 26,
+    "janAushadhiPerPack": 9,
+    "category": "Pain & Swelling",
+    "purpose": {
+      "en": "Anti-inflammatory pain reliever for muscle, joint, or dental pain.",
+      "hi": "मांसपेशियों, जोड़ों या दांत दर्द और सूजन से राहत के लिए।",
+      "te": "కండరాలు, కీళ్ళు లేదా దంతాల నొప్పి మరియు వాపు తగ్గించే మందు."
+    }
+  },
+  {
+    "id": "amoxyclav-625",
+    "genericName": "Amoxicillin 500 mg + Clavulanic Acid 125 mg Tablet",
+    "saltKeywords": ["amoxicillin", "clavulanic acid"],
+    "brandAliases": ["augmentin 625", "augmentin 625 duo", "augmentin", "moxikind cv 625", "clavam 625"],
+    "strength": "625 mg",
+    "packSize": 10,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 204,
+    "janAushadhiPerPack": 58,
+    "category": "Antibiotic",
+    "purpose": {
+      "en": "Broad-spectrum antibiotic; complete the full prescribed course.",
+      "hi": "बैक्टीरियल संक्रमण के लिए एंटीबायोटिक; पूरा कोर्स समय से पूरा करें।",
+      "te": "బ్యాక్టీరియా ఇన్ఫెక్షన్లకు యాంటీబయాటిక్; డాక్టర్ సూచించిన పూర్తి కోర్సు వేసుకోండి."
+    }
+  },
+  {
+    "id": "ibuprofen-paracetamol",
+    "genericName": "Ibuprofen 400 mg + Paracetamol 325 mg Tablet",
+    "saltKeywords": ["ibuprofen", "paracetamol"],
+    "brandAliases": ["combiflam", "ibugesic plus", "flexon"],
+    "strength": "400 mg / 325 mg",
+    "packSize": 20,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 48,
+    "janAushadhiPerPack": 16,
+    "category": "Fever & Pain",
+    "purpose": {
+      "en": "Combination pain & fever tablet containing both Ibuprofen and Paracetamol.",
+      "hi": "दर्द और बुखार की संयुक्त गोली (इसमें इबुप्रोफेन और पैरासिटामोल दोनों हैं)।",
+      "te": "నొప్పి మరియు జ్వరానికి కలిపిన మాత్ర (ఇందులో ఐబుప్రోఫెన్ మరియు పారాసెటమాల్ రెండూ ఉన్నాయి)."
+    }
+  },
+  {
+    "id": "montelukast-levocetirizine",
+    "genericName": "Montelukast 10 mg + Levocetirizine 5 mg Tablet",
+    "saltKeywords": ["montelukast", "levocetirizine"],
+    "brandAliases": ["montair-lc", "montair lc", "montek lc", "telekast l", "montina l"],
+    "strength": "10 mg / 5 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 245,
+    "janAushadhiPerPack": 28,
+    "category": "Allergy & Sinus",
+    "purpose": {
+      "en": "Controls sneezing, runny nose, and allergy-related wheezing. Best at night.",
+      "hi": "छींक, नाक बहने और एलर्जी से राहत के लिए। रात को लेना बेहतर होता है।",
+      "te": "తుమ్ములు, ముక్కు కారడం మరియు అలెర్జీని తగ్గిస్తుంది. రాత్రి వేసుకోవడం మంచిది."
+    }
+  },
+  {
+    "id": "ranitidine-150",
+    "genericName": "Ranitidine 150 mg Tablet",
+    "saltKeywords": ["ranitidine"],
+    "brandAliases": ["rantac 150", "rantac", "aciloc 150", "zinetac 150"],
+    "strength": "150 mg",
+    "packSize": 30,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 46,
+    "janAushadhiPerPack": 14,
+    "category": "Acidity & Gastric",
+    "purpose": {
+      "en": "Reduces stomach acid and prevents heartburn or gastric irritation.",
+      "hi": "पेट का एसिड कम करने और जलन रोकने के लिए।",
+      "te": "కడుపులో యాసిడ్‌ను తగ్గించి గుండెల్లో మంటను నివారిస్తుంది."
+    }
+  },
+  {
+    "id": "metformin-500",
+    "genericName": "Metformin 500 mg SR Tablet",
+    "saltKeywords": ["metformin"],
+    "brandAliases": ["glycomet 500", "glycomet", "glucophage 500", "obimet 500"],
+    "strength": "500 mg",
+    "packSize": 20,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 45,
+    "janAushadhiPerPack": 15,
+    "category": "Diabetes",
+    "purpose": {
+      "en": "First-line diabetes medicine that lowers blood sugar safely.",
+      "hi": "ब्लड शुगर कम करने के लिए डायबिटीज़ की प्रमुख दवा।",
+      "te": "రక్తంలో చక్కెరను నియంత్రించే ప్రధాన డయాబెటిస్ మందు."
+    }
+  },
+  {
+    "id": "amlodipine-5",
+    "genericName": "Amlodipine 5 mg Tablet",
+    "saltKeywords": ["amlodipine"],
+    "brandAliases": ["amlong 5", "stamlo 5", "amlokind 5", "amlocor 5"],
+    "strength": "5 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 44,
+    "janAushadhiPerPack": 8,
+    "category": "Blood Pressure",
+    "purpose": {
+      "en": "Relaxes blood vessels to control blood pressure.",
+      "hi": "नसों को आराम देकर ब्लड प्रेशर नियंत्रित रखती है।",
+      "te": "రక్తనాళాలను సడలించి రక్తపోటును నియంత్రిస్తుంది."
+    }
+  },
+  {
+    "id": "levothyroxine-50",
+    "genericName": "Thyroxine Sodium 50 mcg Tablet",
+    "saltKeywords": ["levothyroxine", "thyroxine"],
+    "brandAliases": ["thyronorm 50", "eltroxin 50", "thyrox 50"],
+    "strength": "50 mcg",
+    "packSize": 100,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 122,
+    "janAushadhiPerPack": 46,
+    "category": "Thyroid",
+    "purpose": {
+      "en": "Replaces thyroid hormone; take on an empty stomach early morning.",
+      "hi": "थायराइड हार्मोन की पूर्ति के लिए; सुबह खाली पेट लें।",
+      "te": "థైరాయిడ్ హార్మోన్ సమతుల్యత కోసం; ఉదయం ఖాళీ కడుపుతో వేసుకోండి."
+    }
+  },
+  {
+    "id": "cetirizine-10",
+    "genericName": "Cetirizine 10 mg Tablet",
+    "saltKeywords": ["cetirizine"],
+    "brandAliases": ["cetrizine", "cetzine", "alerid", "okacet", "zyrtec"],
+    "strength": "10 mg",
+    "packSize": 10,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 22,
+    "janAushadhiPerPack": 5,
+    "category": "Allergy",
+    "purpose": {
+      "en": "Relieves allergy itching, rashes, and sneezing.",
+      "hi": "एलर्जी की खुजली, चकत्ते और छींक से राहत के लिए।",
+      "te": "అలెర్జీ దురద, దద్దుర్లు మరియు తుమ్ములను తగ్గిస్తుంది."
+    }
+  },
+  {
+    "id": "metronidazole-400",
+    "genericName": "Metronidazole 400 mg Tablet",
+    "saltKeywords": ["metronidazole"],
+    "brandAliases": ["flagyl 400", "flagyl", "metrogyl 400"],
+    "strength": "400 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 24,
+    "janAushadhiPerPack": 9,
+    "category": "Antibiotic / Stomach",
+    "purpose": {
+      "en": "Treats stomach, dental, and anaerobic infections. Strictly avoid alcohol.",
+      "hi": "पेट और दांत के संक्रमण के लिए। इस दवा के दौरान शराब बिल्कुल न लें।",
+      "te": "కడుపు మరియు దంత ఇన్ఫెక్షన్లకు. ఈ మందు వాడేటప్పుడు మద్యం పూర్తిగా మానుకోండి."
+    }
+  },
+  {
+    "id": "rosuvastatin-10",
+    "genericName": "Rosuvastatin 10 mg Tablet",
+    "saltKeywords": ["rosuvastatin"],
+    "brandAliases": ["rosuvas 10", "rozavel 10", "crestore 10"],
+    "strength": "10 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 265,
+    "janAushadhiPerPack": 24,
+    "category": "Cholesterol",
+    "purpose": {
+      "en": "Controls high cholesterol and reduces long-term heart risk.",
+      "hi": "हाई कोलेस्ट्रॉल नियंत्रित करने और दिल की बीमारी का जोखिम घटाने के लिए।",
+      "te": "అధిక కొలెస్ట్రాల్‌ను తగ్గించి గుండె సంబంధిత ప్రమాదాన్ని తగ్గిస్తుంది."
+    }
+  },
+  {
+    "id": "vitamin-d3-60k",
+    "genericName": "Cholecalciferol (Vitamin D3) 60,000 IU Sachet/Capsule",
+    "saltKeywords": ["cholecalciferol", "vitamin d3"],
+    "brandAliases": ["d-rise 60k", "uprise-d3 60k", "calcirol", "arachitol"],
+    "strength": "60,000 IU",
+    "packSize": 4,
+    "unitLabel": "capsules",
+    "brandedMrpPerPack": 140,
+    "janAushadhiPerPack": 36,
+    "category": "Vitamin",
+    "purpose": {
+      "en": "Supports bone strength and corrects Vitamin D deficiency.",
+      "hi": "हड्डियों की मजबूती और विटामिन डी की कमी पूरी करने के लिए।",
+      "te": "ఎముకల బలానికి మరియు విటమిన్ డి లోపాన్ని సరిచేయడానికి."
+    }
+  },
+  {
+    "id": "omeprazole-20",
+    "genericName": "Omeprazole 20 mg Capsule",
+    "saltKeywords": ["omeprazole"],
+    "brandAliases": ["omez 20", "omez", "ocid 20"],
+    "strength": "20 mg",
+    "packSize": 15,
+    "unitLabel": "capsules",
+    "brandedMrpPerPack": 68,
+    "janAushadhiPerPack": 12,
+    "category": "Acidity & Gastric",
+    "purpose": {
+      "en": "Lowers acid production to relieve heartburn and ulcers.",
+      "hi": "एसिड बनना कम करके जलन और अल्सर में आराम देती है।",
+      "te": "యాసిడ్ ఉత్పత్తిని తగ్గించి గుండెల్లో మంట మరియు అల్సర్లకు ఉపశమనం ఇస్తుంది."
+    }
+  },
+  {
+    "id": "diclofenac-50",
+    "genericName": "Diclofenac Sodium 50 mg Tablet",
+    "saltKeywords": ["diclofenac"],
+    "brandAliases": ["voveran 50", "voveran", "reactin 50"],
+    "strength": "50 mg",
+    "packSize": 15,
+    "unitLabel": "tablets",
+    "brandedMrpPerPack": 62,
+    "janAushadhiPerPack": 10,
+    "category": "Pain & Swelling",
+    "purpose": {
+      "en": "Strong anti-inflammatory painkiller; always take after food.",
+      "hi": "दर्द और सूजन की तेज़ दवा; हमेशा खाना खाने के बाद लें।",
+      "te": "తీవ్రమైన నొప్పి మరియు వాపు తగ్గించే మందు; ఎప్పుడూ భోజనం తర్వాతే వేసుకోండి."
+    }
+  }
+]

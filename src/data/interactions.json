@@ -1,0 +1,142 @@
+{
+  "duplicateSaltRules": [
+    {
+      "salt": "paracetamol",
+      "severity": "duplicate",
+      "title": {
+        "en": "Duplicate Paracetamol Detected",
+        "hi": "पैरासिटामोल दोहराव चेतावनी",
+        "te": "పారాసెటమాల్ పునరావృత హెచ్చరిక"
+      },
+      "message": {
+        "en": "Two medicines in this prescription contain Paracetamol. Taking both together can exceed the safe daily liver limit. Confirm spacing and total dose with your doctor or pharmacist.",
+        "hi": "इस पर्चे में दो दवाइयों में पैरासिटामोल मौजूद है। दोनों को एक साथ लेने से लिवर पर असर पड़ सकता है। कृपया डॉक्टर या फार्मासिस्ट से सही अंतर और खुराक की पुष्टि करें।",
+        "te": "ఈ ప్రిస్క్రిప్షన్‌లోని రెండు మందులలో పారాసెటమాల్ ఉంది. రెండూ కలిపి వేసుకోవడం వల్ల కాలేయంపై భారం పడుతుంది. దయచేసి డాక్టర్ లేదా ఫార్మసిస్ట్‌తో మోతాదును నిర్ధారించుకోండి."
+      }
+    },
+    {
+      "salt": "ibuprofen",
+      "severity": "duplicate",
+      "title": {
+        "en": "Duplicate Painkiller (Ibuprofen)",
+        "hi": "दर्द निवारक (इबुप्रोफेन) दोहराव चेतावनी",
+        "te": "నొప్పి నివారిణి (ఐబుప్రోఫెన్) పునరావృతం"
+      },
+      "message": {
+        "en": "More than one medicine contains Ibuprofen. This raises stomach acidity and kidney strain risks.",
+        "hi": "एक से अधिक दवाइयों में इबुप्रोफेन है। इससे पेट में जलन और किडनी पर दबाव का जोखिम बढ़ सकता है।",
+        "te": "ఒకటి కంటే ఎక్కువ మందులలో ఐబుప్రోఫెన్ ఉంది. ఇది కడుపు మంట మరియు మూత్రపిండాల ఒత్తిడిని పెంచవచ్చు."
+      }
+    }
+  ],
+  "pairRules": [
+    {
+      "id": "aspirin-nsaid",
+      "saltA": "aspirin",
+      "saltB": "ibuprofen",
+      "severity": "critical",
+      "title": {
+        "en": "Aspirin + Ibuprofen Interaction",
+        "hi": "एस्पिरिन और इबुप्रोफेन टकराव चेतावनी",
+        "te": "ఆస్పిరిన్ + ఐబుప్రోఫెన్ పరస్పర చర్య హెచ్చరిక"
+      },
+      "message": {
+        "en": "Ibuprofen (Brufen) can block the heart-protection benefit of low-dose Aspirin (Ecosprin) and increase stomach bleeding risk. Ask your doctor before taking both together.",
+        "hi": "इबुप्रोफेन (ब्रूफेन) कम खुराक वाली एस्पिरिन (इकोस्प्रिन) के दिल की सुरक्षा वाले असर को कम कर सकता है और पेट में रक्तस्राव का खतरा बढ़ा सकता है। दोनों साथ लेने से पहले डॉक्टर से सलाह लें।",
+        "te": "ఐబుప్రోఫెన్ (బ్రూఫెన్) తక్కువ మోతాదు ఆస్పిరిన్ (ఇకోస్ప్రిన్) యొక్క గుండె రక్షణ ప్రభావాన్ని తగ్గించి కడుపులో రక్తస్రావం ప్రమాదాన్ని పెంచవచ్చు. రెండూ కలిపి వేసుకునే ముందు డాక్టర్‌ను అడగండి."
+      }
+    },
+    {
+      "id": "aspirin-diclofenac",
+      "saltA": "aspirin",
+      "saltB": "diclofenac",
+      "severity": "critical",
+      "title": {
+        "en": "Aspirin + Diclofenac Bleeding Risk",
+        "hi": "एस्पिरिन और डाइक्लोफेनाक चेतावनी",
+        "te": "ఆస్పిరిన్ + డైక్లోఫెనాక్ రక్తస్రావ ప్రమాదం"
+      },
+      "message": {
+        "en": "Taking Diclofenac with Aspirin increases the risk of stomach ulcers and bleeding. Confirm with your physician.",
+        "hi": "एस्पिरिन के साथ डाइक्लोफेनाक लेने से पेट में अल्सर और रक्तस्राव का खतरा बढ़ता है। डॉक्टर से पुष्टि करें।",
+        "te": "ఆస్పిరిన్‌తో డైక్లోఫెనాక్ తీసుకోవడం వల్ల కడుపు అల్సర్ మరియు రక్తస్రావం ప్రమాదం పెరుగుతుంది."
+      }
+    },
+    {
+      "id": "azithromycin-pan-timing",
+      "saltA": "azithromycin",
+      "saltB": "diphenhydramine",
+      "severity": "caution",
+      "title": {
+        "en": "Drowsiness & Antibiotic Course Note",
+        "hi": "नींद आने की सावधानी और एंटीबायोटिक सलाह",
+        "te": "నిద్ర జాగ్రత్త & యాంటీబయాటిక్ సూచన"
+      },
+      "message": {
+        "en": "Benadryl syrup can cause drowsiness—avoid driving after the night dose. Complete all 3 days of Azithromycin even if fever improves early.",
+        "hi": "बेनाड्रिल सिरप से नींद आ सकती है—रात की खुराक के बाद वाहन न चलाएँ। बुखार कम होने पर भी एज़िथ्रोमाइसिन के पूरे 3 दिन का कोर्स पूरा करें।",
+        "te": "బెనాడ్రిల్ సిరప్ వల్ల నిద్ర రావచ్చు—రాత్రి మోతాదు తర్వాత డ్రైవింగ్ చేయవద్దు. జ్వరం తగ్గినా అజిత్రోమైసిన్ 3 రోజుల కోర్సును పూర్తి చేయండి."
+      }
+    },
+    {
+      "id": "amoxyclav-rantac-note",
+      "saltA": "amoxicillin",
+      "saltB": "ranitidine",
+      "severity": "caution",
+      "title": {
+        "en": "Timing Tip: Separate Acidity & Antibiotic",
+        "hi": "समय सुझाव: गैस और एंटीबायोटिक में अंतर रखें",
+        "te": "సమయ సూచన: యాసిడిటీ మరియు యాంటీబయాటిక్ మధ్య విరామం"
+      },
+      "message": {
+        "en": "Take Rantac before meals and Augmentin after meals as written, to protect your stomach while keeping antibiotic absorption steady.",
+        "hi": "लिखे गए अनुसार रैंटैक खाने से पहले और ऑगमेंटिन खाने के बाद लें ताकि पेट सुरक्षित रहे और एंटीबायोटिक का असर पूरा मिले।",
+        "te": "కడుపును రక్షించడానికి రాంటాక్ భోజనానికి ముందు మరియు ఆగ్మెంటిన్ భోజనం తర్వాత వేసుకోండి."
+      }
+    }
+  ],
+  "singleDrugAdvisories": [
+    {
+      "salt": "metronidazole",
+      "severity": "critical",
+      "title": {
+        "en": "Avoid Alcohol Completely",
+        "hi": "शराब से पूर्ण परहेज करें",
+        "te": "మద్యాన్ని పూర్తిగా మానుకోండి"
+      },
+      "message": {
+        "en": "Do not drink alcohol while taking Metronidazole and for 48 hours after finishing it, as it causes severe nausea and vomiting.",
+        "hi": "मेट्रोनिडाजोल लेते समय और खत्म होने के 48 घंटे बाद तक शराब बिल्कुल न लें, इससे तेज़ मतली और उल्टी हो सकती है।",
+        "te": "మెట్రోనిడజోల్ వాడేటప్పుడు మరియు ఆపిన 48 గంటల వరకు మద్యం తీసుకోకండి; దీనివల్ల తీవ్ర వికారం, వాంతులు వస్తాయి."
+      }
+    },
+    {
+      "salt": "montelukast",
+      "severity": "caution",
+      "title": {
+        "en": "May Cause Mild Drowsiness",
+        "hi": "हल्की नींद आ सकती है",
+        "te": "తేలికపాటి నిద్ర రావచ్చు"
+      },
+      "message": {
+        "en": "Montair-LC contains Levocetirizine which can cause sleepiness. Take it at night and avoid driving if you feel drowsy.",
+        "hi": "मोंटेयर-एलसी में लेवोसेटिरिज़िन है जिससे नींद आ सकती है। इसे रात को लें और सुस्ती लगने पर गाड़ी न चलाएँ।",
+        "te": "మాంటైర్-ఎల్‌సి లో లెవోసెటిరిజిన్ ఉంది, దీనివల్ల నిద్ర రావచ్చు. దీనిని రాత్రి వేసుకోండి."
+      }
+    },
+    {
+      "salt": "glimepiride",
+      "severity": "caution",
+      "title": {
+        "en": "Low Blood Sugar Warning",
+        "hi": "लो ब्लड शुगर सावधानी",
+        "te": "తక్కువ బ్లడ్ షుగర్ జాగ్రత్త"
+      },
+      "message": {
+        "en": "Do not skip breakfast after taking Glycomet-GP 2, as it may cause dizziness or sudden low blood sugar.",
+        "hi": "ग्लाइकोमेट-जीपी 2 लेने के बाद नाश्ता बिल्कुल न छोड़ें, वरना चक्कर या शुगर अचानक कम हो सकती है।",
+        "te": "గ్లైకోమెట్-జీపీ 2 వేసుకున్న తర్వాత అల్పాహారం మానవద్దు; లేకపోతే తల తిరగడం లేదా షుగర్ తగ్గవచ్చు."
+      }
+    }
+  ]
+}
